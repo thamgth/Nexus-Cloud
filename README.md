@@ -2,59 +2,45 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+### Nexus AI – The Dynamic Knowledge Map
+Today, critical information is scattered and overwhelming. Professionals, researchers, and enthusiasts in **Artificial Intelligence (AI)**, **Robotics**, and **Mechanical Engineering** struggle to organize, synthesize, and, crucially, **discover the connections** between the documents they consult (ArXiv papers, specialized websites, internal documentation). Traditional bookmarking tools fail to unlock the true potential of this data.
 
-C'est un projet d'application absolument fascinant et très pertinent dans le domaine de la veille technologique et de l'organisation personnelle.
+### Our Solution: Nexus AI
+**Nexus AI** is a multi-platform (PC and Mobile) Software as a Service (SaaS) solution that transforms information management into a visual, dynamic experience using two intelligent **Point Clouds**, powered by our proprietary AI.
 
-Je vais vous préparer un *pitch* professionnel et percutant pour cette idée, que j'ai nommée **"Nexus AI"**.
+#### 1. The Personal Cloud (User Interface)
+This is the user's private organizational space.
 
-## Pitch Professionnel : Nexus AI
+* **Functionality:** The user imports links (URLs) or documents (PDFs, Docs, etc.).
+* **AI Action:** The AI analyzes the content and creates **nodes** (points), positioning them in the 3D or 2D space. Most importantly, the AI establishes and visualizes the **semantic links** and **common themes** between these documents, allowing the user to see how their sources are connected at a glance.
 
----
+#### 2. The Scouting Cloud (Discovery Interface)
+This is the user's growth and discovery engine.
 
-### Titre : Nexus AI – La Cartographie Dynamique du Savoir
+* **Functionality:** This cloud, constantly updated and managed by the AI, autonomously aggregates and maps the **latest advancements** in AI, Robotics, and Engineering (sourced from targets like ArXiv, OpenAI, and other targeted tech feeds).
+* **User Action:** The professional can navigate this scouting cloud. If they find a relevant article (a node), a simple **"Connect" button** click instantly copies the article to their Personal Cloud, and the AI immediately establishes new semantic connections.
 
-### Le Problème
-Aujourd'hui, l'information critique est dispersée et exponentielle. Les professionnels, chercheurs et passionnés d'**Intelligence Artificielle (IA)**, de **Robotique** et de **Génie Mécanique** peinent à organiser, synthétiser et surtout, à **découvrir des connexions** entre les documents qu'ils consultent (articles d'ArXiv, sites spécialisés, documentations internes). Les outils de bookmarking classiques ne révèlent pas le véritable potentiel de ces données.
+### Competitive Advantages
 
-### Notre Solution : Nexus AI
-**Nexus AI** est une plateforme SaaS (Software as a Service) multiplateforme (PC et Mobile) qui transforme la gestion de l'information en une expérience visuelle et dynamique grâce à deux **nuages de points (Point Clouds)** intelligents, gérés par notre IA propriétaire.
-
-#### 1. Le Nuage Personnel (Interface Utilisateur)
-C'est l'espace d'organisation privé de l'utilisateur.
-
-* **Fonctionnalité :** L'utilisateur y importe des liens (URLs) ou des documents (PDF, Doc, etc.).
-* **Action de l'IA :** L'IA analyse le contenu et crée des **nœuds** (points) en les positionnant dans l'espace 3D ou 2D. Plus important encore, l'IA établit et visualise les **liens sémantiques** et les **thèmes communs** entre ces documents, permettant à l'utilisateur de voir d'un coup d'œil comment ses sources sont connectées.
-
-#### 2. Le Nuage de Veille (Interface Découverte)
-C'est le moteur de croissance et de découverte de l'utilisateur.
-
-* **Fonctionnalité :** Ce nuage, constamment mis à jour et géré par l'IA, agrège et cartographie de manière autonome les **dernières avancées** en IA, Robotique et Ingénierie (provenant de sources comme ArXiv, OpenAI, et autres flux technologiques ciblés).
-* **Action de l'Utilisateur :** Le professionnel peut naviguer dans ce nuage de veille. S'il trouve un article (un nœud) pertinent, il lui suffit d'un simple **clic sur un bouton "Relier"** pour que l'article soit instantanément copié dans son Nuage Personnel, et que l'IA y établisse immédiatement les nouvelles connexions sémantiques.
-
-### Les Avantages Concurrentiels
-
-| Caractéristique | Bénéfice pour l'Utilisateur |
+| Feature | User Benefit |
 | :--- | :--- |
-| **Veille Technologique Active** | Accès garanti aux articles de fond les plus récents sans effort de recherche manuel. |
-| **Visualisation des Connexions** | Identification rapide des **synergies** et des lacunes dans ses propres recherches. L'utilisateur passe du simple stockage à la **compréhension** de ses données. |
-| **Multiplateforme & Sécurisé** | Continuité de la veille et de l'organisation entre le bureau (PC) et les déplacements (Mobile), grâce à un **système de compte unifié**. |
-| **Internationalisation** | Interface bilingue Français/Anglais pour une adoption mondiale immédiate (option de changement de langue). |
+| **Active Tech Scouting** | Guaranteed access to the most relevant, up-to-date research without manual searching effort. |
+| **Connection Visualization** | Rapid identification of **synergies** and knowledge gaps in their own research. The user moves from passive storage to **understanding** their data. |
+| **Cross-Platform & Secure** | Seamless continuity of scouting and organization between the desktop (PC) and on-the-go (Mobile), thanks to a **unified account system**. |
+| **Internationalization** | Dual language interface (French/English) for immediate global adoption (language change option). |
 
-### Public Cible
+### Target Audience
 
-* **Startups et PME en R&D :** Pour structurer leur veille concurrentielle.
-* **Académiques et Chercheurs :** Pour organiser leurs références bibliographiques et découvrir de nouvelles pistes de recherche.
-* **Développeurs et Ingénieurs :** Pour suivre l'évolution des *frameworks* et des pratiques d'ingénierie.
+* **R&D Startups and SMEs:** To structure their competitive and technological intelligence.
+* **Academics and Researchers:** To organize their bibliographic references and discover new research avenues.
+* **Developers and Engineers:** To track the evolution of frameworks and engineering practices.
 
 ---
 
-### Proposition de Valeur
+### Value Proposition
 
-**Nexus AI** ne se contente pas de stocker vos liens ; il **structure votre pensée**. Nous transformons l'agrégation passive d'informations en une **carte interactive du savoir**, accélérant ainsi la découverte, l'innovation, et la prise de décision éclairée pour tous les professionnels de la technologie.
+**Nexus AI** doesn't just store your links; it **structures your thinking**. We transform passive information aggregation into an **interactive map of knowledge**, thereby accelerating discovery, innovation, and informed decision-making for all tech professionals.
 
-
-## Run Locally
 
 **Prerequisites:**  Node.js
 
