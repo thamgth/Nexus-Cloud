@@ -1,0 +1,5 @@
+{
+  "name": "Knowledge Cloud",
+  "description": "An application to create personal knowledge graphs and discover AI-curated content, with nodes and connections visualized as a point cloud. It supports English and French and syncs across devices.",
+  "requestFramePermissions": []
+}
